@@ -45,32 +45,30 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/jshemas/contextAwareXss.git",
-    "web": "http://github.com/jshemas/contextAwareXss"
+    "url": "git+ssh://git@github.com/jshemas/uuidValidator.git",
+    "web": "http://github.com/jshemas/uuidValidator"
   },
   "keywords": [
-    "xss",
-    "context-aware",
-    "security",
-    "filtering",
-    "encoding",
-    "html-escaping",
-    "uri-encoding",
-    "css-security",
-    "output-encoding",
-    "sanitization",
+    "uuid",
+    "uuid-validation",
+    "validation",
+    "validator",
     "typescript",
+    "node",
     "browser",
-    "nodejs",
-    "express"
+    "uint8array",
+    "nil-uuid",
+    "uuid-v1",
+    "uuid-v4",
+    "uuid-v7"
   ],
   "author": {
     "name": "Josh Shemas",
     "email": "jjs90jjs@gmail.com",
     "url": "https://github.com/jshemas"
   },
-  "homepage": "https://github.com/jshemas/contextAwareXss",
+  "homepage": "https://github.com/jshemas/uuidValidator",
   "bugs": {
-    "url": "https://github.com/jshemas/contextAwareXss/issues"
+    "url": "https://github.com/jshemas/uuidValidator/issues"
   }
 }
