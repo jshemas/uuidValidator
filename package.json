@@ -14,7 +14,7 @@
     "ci": "npm run eslint && npm run build && npm run build:declaration && npm run test",
     "eslint:fix": "eslint . --ext .js,.ts --fix",
     "eslint": "eslint . --ext .js,.ts",
-    "test": "npm run build && npm run build:declaration && tsc --project tsconfig.tests.json --noEmit && node --test \"tests/**/*.test.mjs\""
+    "test": "npm run build && npm run build:declaration && tsc --project tsconfig.tests.json --noEmit && node --test"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
