@@ -64,6 +64,13 @@ test('rejects malformed UUIDs and variant mismatches', () => {
 test('accepts the nil and max UUIDs', () => {
   assert.equal(validate('00000000-0000-0000-0000-000000000000'), true)
   assert.equal(validate('ffffffff-ffff-ffff-ffff-ffffffffffff'), true)
+  assert.equal(validate('00000000-0000-0000-0000-000000000000'.toUpperCase()), true)
+  assert.equal(validate('ffffffff-ffff-ffff-ffff-ffffffffffff'.toUpperCase()), true)
+
+  for (const version of [1, 2, 3, 4, 5, 6, 7, 8]) {
+    assert.equal(validate('00000000-0000-0000-0000-000000000000', version), false)
+    assert.equal(validate('ffffffff-ffff-ffff-ffff-ffffffffffff', version), false)
+  }
 })
 
 test('validates UUID byte arrays', () => {
